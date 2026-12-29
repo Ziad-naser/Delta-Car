@@ -1,0 +1,6 @@
+{
+  "name": "دلتا درايف — Delta Drive 3D Racing Simulator",
+  "description": "An immersive 3D car racing and driving simulation studio powered by Three.js with advanced garage customization, telemetry, and game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

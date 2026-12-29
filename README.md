@@ -1,11 +1,26 @@
-<div align="center">
+# Delta Drive
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An immersive 3D open-world driving, delivery, and simulation game built with Three.js and Vite.
 
-  <h1>Built with AI Studio</h2>
+## Project Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `index.html` — Main game application, 3D engine loop, HUD, survival system, and vehicle audio
+- `public/js/` — Modular world, vehicle, interior, port zone, props, and laptop/mission scripts
+- `public/images/` — UI logo and badge assets
+- `public/audio/` — Game voice and audio assets
+- `public/wheels/` — Vehicle wheel textures
+- `public/port-models/` & `public/temp-models/` — 3D FBX/JSON world models and textures
+- `vite.config.ts` — Vite configuration
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
